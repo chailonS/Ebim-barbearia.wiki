@@ -260,7 +260,7 @@
 
     <!-- Footer -->
     <footer class="bg-dark-800 border-t border-dark-700 py-4 text-center text-xs text-zinc-500">
-        <p>© <span id="year"></span> Barba & Estilo - Sistema de Agendamentos</p>
+        <p>© <span id="year"></span> Ebim Barbeiro - Sistema de Agendamentos</p>
     </footer>
 
     <!-- SCRIPT DA APLICAÇÃO -->
